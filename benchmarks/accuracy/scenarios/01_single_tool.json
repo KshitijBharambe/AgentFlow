@@ -1,0 +1,62 @@
+[
+  {
+    "name": "st_echo_hello",
+    "task_class": "single_tool",
+    "input": {"message": "hello"},
+    "expected": "hello"
+  },
+  {
+    "name": "st_echo_uuid",
+    "task_class": "single_tool",
+    "input": {"message": "abc-123-xyz"},
+    "expected": "abc-123-xyz"
+  },
+  {
+    "name": "st_echo_number",
+    "task_class": "single_tool",
+    "input": {"message": "42"},
+    "expected": "42"
+  },
+  {
+    "name": "st_echo_sentence",
+    "task_class": "single_tool",
+    "input": {"message": "the quick brown fox"},
+    "expected": "the quick brown fox"
+  },
+  {
+    "name": "st_echo_json_value",
+    "task_class": "single_tool",
+    "input": {"message": "status:ok"},
+    "expected": "status:ok"
+  },
+  {
+    "name": "st_echo_special_chars",
+    "task_class": "single_tool",
+    "input": {"message": "ping!#2024"},
+    "expected": "ping!#2024"
+  },
+  {
+    "name": "st_echo_empty_like",
+    "task_class": "single_tool",
+    "input": {"message": "EMPTY"},
+    "expected": "EMPTY"
+  },
+  {
+    "name": "st_echo_long",
+    "task_class": "single_tool",
+    "input": {"message": "this is a longer message that should be echoed verbatim without modification"},
+    "expected": "this is a longer message that should be echoed verbatim without modification"
+  },
+  {
+    "name": "st_echo_numeric_string",
+    "task_class": "single_tool",
+    "input": {"message": "3.14159"},
+    "expected": "3.14159"
+  },
+  {
+    "name": "st_echo_caps",
+    "task_class": "single_tool",
+    "input": {"message": "AGENTFLOW_BENCHMARK"},
+    "expected": "AGENTFLOW_BENCHMARK"
+  }
+]

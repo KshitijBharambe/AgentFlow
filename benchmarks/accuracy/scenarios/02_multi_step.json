@@ -1,0 +1,113 @@
+[
+  {
+    "name": "ms_summarize_and_classify",
+    "task_class": "multi_step",
+    "input": {
+      "questions": [
+        "What is the capital of France?",
+        "Classify the following as a city or country: Paris"
+      ]
+    },
+    "expected": "Paris is both the capital of France and a city"
+  },
+  {
+    "name": "ms_extract_and_count",
+    "task_class": "multi_step",
+    "input": {
+      "questions": [
+        "List three primary colors",
+        "How many did you list?"
+      ]
+    },
+    "expected": "three"
+  },
+  {
+    "name": "ms_compare_and_rank",
+    "task_class": "multi_step",
+    "input": {
+      "questions": [
+        "Which is larger: 100 or 200?",
+        "By what factor?"
+      ]
+    },
+    "expected": "2"
+  },
+  {
+    "name": "ms_define_and_apply",
+    "task_class": "multi_step",
+    "input": {
+      "questions": [
+        "What does HTTP stand for?",
+        "Is HTTPS a secure version of the protocol you defined?"
+      ]
+    },
+    "expected": "HyperText Transfer Protocol"
+  },
+  {
+    "name": "ms_translate_and_verify",
+    "task_class": "multi_step",
+    "input": {
+      "questions": [
+        "What is 'bonjour' in English?",
+        "What language is 'bonjour' from?"
+      ]
+    },
+    "expected": "hello"
+  },
+  {
+    "name": "ms_calculate_and_explain",
+    "task_class": "multi_step",
+    "input": {
+      "questions": [
+        "What is 15% of 200?",
+        "Explain what percentage means in one sentence"
+      ]
+    },
+    "expected": "30"
+  },
+  {
+    "name": "ms_identify_and_describe",
+    "task_class": "multi_step",
+    "input": {
+      "questions": [
+        "Name the programming language known as 'the language of the web' for browsers",
+        "Is it statically or dynamically typed?"
+      ]
+    },
+    "expected": "JavaScript"
+  },
+  {
+    "name": "ms_sequence_and_validate",
+    "task_class": "multi_step",
+    "input": {
+      "questions": [
+        "List the first three Fibonacci numbers",
+        "What is the sum of those three numbers?"
+      ]
+    },
+    "expected": "4"
+  },
+  {
+    "name": "ms_convert_and_compare",
+    "task_class": "multi_step",
+    "input": {
+      "questions": [
+        "Convert 1 kilometer to meters",
+        "Is 1500 meters more or less than 1 kilometer?"
+      ]
+    },
+    "expected": "1000"
+  },
+  {
+    "name": "ms_categorize_and_list",
+    "task_class": "multi_step",
+    "input": {
+      "questions": [
+        "Name two compiled programming languages",
+        "Name two interpreted programming languages",
+        "How many total languages did you name?"
+      ]
+    },
+    "expected": "four"
+  }
+]

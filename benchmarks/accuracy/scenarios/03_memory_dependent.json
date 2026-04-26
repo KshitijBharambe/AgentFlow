@@ -1,0 +1,92 @@
+[
+  {
+    "name": "mem_recall_name",
+    "task_class": "memory_dependent",
+    "input": {
+      "context_hint": "The user's name was previously stored as Alice",
+      "question": "What is the user's name based on prior context?"
+    },
+    "expected": "Alice"
+  },
+  {
+    "name": "mem_recall_preference",
+    "task_class": "memory_dependent",
+    "input": {
+      "context_hint": "User previously selected Python as their preferred language",
+      "question": "What programming language does this user prefer?"
+    },
+    "expected": "Python"
+  },
+  {
+    "name": "mem_recall_project",
+    "task_class": "memory_dependent",
+    "input": {
+      "context_hint": "The active project is named AgentFlow",
+      "question": "What is the name of the current project from memory?"
+    },
+    "expected": "AgentFlow"
+  },
+  {
+    "name": "mem_recall_threshold",
+    "task_class": "memory_dependent",
+    "input": {
+      "context_hint": "The latency SLA threshold was set to 200ms in a previous session",
+      "question": "What was the latency SLA threshold previously configured?"
+    },
+    "expected": "200ms"
+  },
+  {
+    "name": "mem_recall_count",
+    "task_class": "memory_dependent",
+    "input": {
+      "context_hint": "User previously completed 7 tasks in this project",
+      "question": "How many tasks did the user complete previously?"
+    },
+    "expected": "7"
+  },
+  {
+    "name": "mem_recall_error_pattern",
+    "task_class": "memory_dependent",
+    "input": {
+      "context_hint": "The last known error was a TimeoutError on the payment service",
+      "question": "What was the last error type recorded for this user?"
+    },
+    "expected": "TimeoutError"
+  },
+  {
+    "name": "mem_recall_config_key",
+    "task_class": "memory_dependent",
+    "input": {
+      "context_hint": "The API base URL was previously set to https://api.example.com/v2",
+      "question": "What API base URL was stored in memory?"
+    },
+    "expected": "https://api.example.com/v2"
+  },
+  {
+    "name": "mem_recall_team_name",
+    "task_class": "memory_dependent",
+    "input": {
+      "context_hint": "User belongs to the 'platform-infra' team per their profile",
+      "question": "Which team does this user belong to according to stored context?"
+    },
+    "expected": "platform-infra"
+  },
+  {
+    "name": "mem_recall_model_version",
+    "task_class": "memory_dependent",
+    "input": {
+      "context_hint": "The deployed model version was v3.2.1 as of last session",
+      "question": "What model version was last recorded?"
+    },
+    "expected": "v3.2.1"
+  },
+  {
+    "name": "mem_recall_decision",
+    "task_class": "memory_dependent",
+    "input": {
+      "context_hint": "User chose PostgreSQL over MySQL for the database in a prior conversation",
+      "question": "Which database did the user select in a previous session?"
+    },
+    "expected": "PostgreSQL"
+  }
+]
